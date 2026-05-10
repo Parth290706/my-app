@@ -1,0 +1,160 @@
+.home-page {
+  width: 100%;
+  min-height: 100vh;
+
+  background-color: #161616;
+}
+
+/* ===== Hero Section ===== */
+
+.hero-section {
+  width: 100%;
+  height: 100vh;
+
+  background-image: url("https://images.pexels.com/photos/1658112/pexels-photo-1658112.jpeg");
+
+  background-size: cover;
+  background-position: center;
+
+  position: relative;
+}
+
+.hero-overlay {
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.6);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  text-align: center;
+
+  padding: 20px;
+}
+
+.hero-overlay h1 {
+  color: #f19112;
+
+  font-size: 110px;
+
+  font-family: "Playfair Display", serif;
+}
+
+.hero-overlay p {
+  color: white;
+
+  font-size: 24px;
+
+  margin-top: 10px;
+}
+
+.hero-overlay a {
+  margin-top: 30px;
+
+  padding: 15px 35px;
+
+  border-radius: 50px;
+
+  background: linear-gradient(
+    to right,
+    #f19112,
+    #ffb347
+  );
+
+  color: white;
+  text-decoration: none;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  transition: 0.3s ease;
+}
+
+.hero-overlay a:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 8px 20px rgba(241, 145, 18, 0.4);
+}
+
+/* ===== Menu Section ===== */
+
+.menu-section {
+  width: 90%;
+  margin: auto;
+
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.menu-heading {
+  text-align: center;
+}
+
+.menu-heading h2 {
+  color: #f19112;
+
+  font-size: 52px;
+
+  font-family: "Playfair Display", serif;
+}
+
+.menu-heading p {
+  color: #d2cfcf;
+
+  margin-top: 12px;
+
+  font-size: 18px;
+}
+
+/* ===== Product Grid ===== */
+
+.products-grid {
+  margin-top: 60px;
+
+  display: grid;
+
+  grid-template-columns: repeat(
+    auto-fit,
+    minmax(300px, 1fr)
+  );
+
+  gap: 35px;
+}
+
+/* ===== Responsive ===== */
+
+@media (max-width: 768px) {
+  .hero-overlay h1 {
+    font-size: 70px;
+  }
+
+  .hero-overlay p {
+    font-size: 20px;
+  }
+
+  .menu-heading h2 {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-overlay h1 {
+    font-size: 50px;
+  }
+
+  .hero-overlay p {
+    font-size: 16px;
+  }
+
+  .hero-overlay a {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .menu-heading h2 {
+    font-size: 32px;
+  }
+}
